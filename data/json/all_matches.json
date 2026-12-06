@@ -24059,46 +24059,6 @@
       "rank2": 130,
       "win_prob": 78.8,
       "type": "past"
-    },
-    {
-      "date": "2025-12-05",
-      "country": "Qatar",
-      "tournament": "Arab Cup",
-      "team1": "Morocco",
-      "team2": "Oman",
-      "original_team1": "Morocco",
-      "original_team2": "Oman",
-      "flag1": "morocco.png",
-      "flag2": "oman.png",
-      "score1": 0,
-      "score2": 0,
-      "rating1": 5308,
-      "rating2": 4861,
-      "rating_ev": -29,
-      "rank1": 24,
-      "rank2": 99,
-      "win_prob": 89.7,
-      "type": "past"
-    },
-    {
-      "date": "2025-12-05",
-      "country": "Qatar",
-      "tournament": "Arab Cup",
-      "team1": "Saudi Arabia",
-      "team2": "Comoros",
-      "original_team1": "Saudi Arabia",
-      "original_team2": "Comoros",
-      "flag1": "saudi_arabia.png",
-      "flag2": "comoros.png",
-      "score1": 3,
-      "score2": 1,
-      "rating1": 5013,
-      "rating2": 4834,
-      "rating_ev": 19,
-      "rank1": 72,
-      "rank2": 105,
-      "win_prob": 65.0,
-      "type": "past"
     }
   ]
 }
