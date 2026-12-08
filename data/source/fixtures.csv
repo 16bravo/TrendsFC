@@ -1,34 +1,36 @@
 date,home_team,away_team,tournament,country,neutral
 2026-01-31,Guatemala,Mexico,Friendly,United States,True
-2026-03-25,Canada,Panama,CONCACAF League,United States,True
+2026-03-25,Nicaragua,Haiti,CONCACAF Ch q,Nicaragua,False
+2026-03-25,Namibia,Comoros,African Cup qualifier,Namibia,False
 2026-03-25,Niger,Gabon,African Cup qualifier,Niger,False
 2026-03-25,Nigeria,Guinea-Bissau,African Cup qualifier,Nigeria,False
 2026-03-25,Rwanda,Cape Verde,African Cup qualifier,Rwanda,False
 2026-03-25,Senegal,Ethiopia,African Cup qualifier,Senegal,False
-2026-03-25,Sierra Leone,Equatorial Guinea,African Cup qualifier,Sierra Leone,False
 2026-03-25,South Africa,Eritrea,African Cup qualifier,South Africa,False
 2026-03-25,Sudan,Mozambique,African Cup qualifier,Sudan,False
 2026-03-25,Tanzania,Madagascar,African Cup qualifier,Tanzania,False
 2026-03-25,Togo,Zambia,African Cup qualifier,Togo,False
+2026-03-25,Canada,Panama,CONCACAF League,United States,True
 2026-03-25,United States,Mexico,CONCACAF League,United States,False
 2026-03-25,Aruba,Jamaica,CONCACAF Ch q,Aruba,False
 2026-03-25,Dominican Republic,Guatemala,CONCACAF Ch q,Dominican Rep,True
 2026-03-25,El Salvador,Curaçao,CONCACAF Ch q,El Salvador,False
 2026-03-25,French Guiana,Honduras,CONCACAF Ch q,French Guiana,False
-2026-03-25,Nicaragua,Haiti,CONCACAF Ch q,Nicaragua,False
 2026-03-25,Puerto Rico,Costa Rica,CONCACAF Ch q,Puerto Rico,False
 2026-03-25,Trinidad and Tobago,Suriname,CONCACAF Ch q,Trinidad and Tobago,False
-2026-03-25,Namibia,Comoros,African Cup qualifier,Namibia,False
-2026-03-25,Mauritania,Benin,African Cup qualifier,Mauritania,False
 2026-03-25,Morocco,Lesotho,African Cup qualifier,Morocco,False
-2026-03-25,Botswana,Tunisia,African Cup qualifier,Botswana,False
+2026-03-25,Mauritania,Benin,African Cup qualifier,Mauritania,False
+2026-03-25,Sierra Leone,Equatorial Guinea,African Cup qualifier,Sierra Leone,False
+2026-03-25,Malawi,Angola,African Cup qualifier,Malawi,False
+2026-03-25,Belgium,Germany,European League,Belgium,False
+2026-03-25,Mali,Liberia,African Cup qualifier,Mali,False
+2026-03-25,Spain,France,European League,Spain,False
 2026-03-25,Hungary,Serbia,European League A/B,Hungary,False
 2026-03-25,Belarus,Israel,European League B/C,,True
 2026-03-25,Cyprus,North Macedonia,European League B/C,Cyprus,False
 2026-03-25,Algeria,Burundi,African Cup qualifier,Algeria,False
-2026-03-25,Mali,Liberia,African Cup qualifier,Mali,False
-2026-03-25,Belgium,Germany,European League,Belgium,False
-2026-03-25,Burkina Faso,Central African Republic,African Cup qualifier,Burkina Faso,False
+2026-03-25,Botswana,Tunisia,African Cup qualifier,Botswana,False
+2026-03-25,Bosnia and Herzegovinaovina,Denmark,European League A/B,Bosnia and Herzegovina,True
 2026-03-25,Cameroon,Congo,African Cup qualifier,Cameroon,False
 2026-03-25,DR Congo,Zimbabwe,African Cup qualifier,DR Congo,False
 2026-03-25,Egypt,South Sudan,African Cup qualifier,Egypt,False
@@ -36,13 +38,23 @@ date,home_team,away_team,tournament,country,neutral
 2026-03-25,Ivory Coast,Somalia,African Cup qualifier,Ivory Coast,False
 2026-03-25,Kenya,Guinea,African Cup qualifier,Kenya,False
 2026-03-25,Libya,Uganda,African Cup qualifier,Libya,False
-2026-03-25,Malawi,Angola,African Cup qualifier,Malawi,False
-2026-03-25,Bosnia and Herzegovinaovina,Denmark,European League A/B,Bosnia and Herzegovina,True
-2026-03-25,Spain,France,European League,Spain,False
+2026-03-25,Burkina Faso,Central African Republic,African Cup qualifier,Burkina Faso,False
+2026-03-26,Northern Ireland,Montenegro,Euro Champ qual,Northern Ireland,False
+2026-03-26,Moldova,Gibraltar,Euro Champ qual,Moldova,False
+2026-03-26,Malta,Scotland,Euro Champ qual,Malta,False
+2026-03-26,Luxembourg,Lithuania,Euro Champ qual,Luxembourg,False
+2026-03-26,Liechtenstein,Ukraine,Euro Champ qual,Liechtenstein,False
+2026-03-26,Kosovo,Austria,Euro Champ qual,Kosovo,False
+2026-03-26,Albania,Finland,Euro Champ qual,Albania,False
+2026-03-26,Azerbaijan,San Marino,Euro Champ qual,Azerbaijan,False
+2026-03-26,Andorra,Italy,Euro Champ qual,Andorra,False
 2026-03-26,Cuba,Guyana,CONCACAF League B,,True
+2026-03-26,Switzerland,Latvia,Euro Champ qual,Switzerland,False
 2026-03-26,Saint Lucia,St Vincent & Grenadines,CONCACAF League B,,True
-2026-03-27,Slovenia,Wales,European League A/B,Slovenia,False
+2026-03-26,Greece,Kazakhstan,Euro Champ qual,Greece,False
+2026-03-26,Turkey,Slovakia,Euro Champ qual,Turkey,False
 2026-03-27,Estonia,Romania,European League B/C,Estonia,False
+2026-03-27,Slovenia,Wales,European League A/B,Slovenia,False
 2026-03-27,Faroe Islands,Georgia,European League B/C,Faroe Islands,False
 2026-03-27,Ireland,Croatia,European League A/B,Ireland,False
 2026-03-27,Norway,England,European League,Norway,False
@@ -66,41 +78,169 @@ date,home_team,away_team,tournament,country,neutral
 2026-03-28,Guinea-Bissau,Tanzania,African Cup qualifier,Guinea-Bissau,False
 2026-03-28,Jamaica,Aruba,CONCACAF Ch q,Jamaica,False
 2026-03-28,Ghana,Ivory Coast,African Cup qualifier,Ghana,False
-2026-03-28,Eritrea,Kenya,African Cup qualifier,Eritrea,False
+2026-03-28,Angola,Egypt,African Cup qualifier,Angola,False
 2026-03-28,Ethiopia,Sudan,African Cup qualifier,Ethiopia,False
+2026-03-28,Gabon,Morocco,African Cup qualifier,Gabon,False
 2026-03-28,France,Spain,European League A,France,False
-2026-03-28,Germany,Belgium,European League A,Germany,False
 2026-03-28,Denmark,Bosnia and Herzegovinaovina,European League A/B,Denmark,False
 2026-03-28,Serbia,Hungary,European League A/B,Serbia,False
 2026-03-28,Belarus,Israel,European League B/C,,True
-2026-03-28,Gabon,Morocco,African Cup qualifier,Gabon,False
-2026-03-28,Angola,Egypt,African Cup qualifier,Angola,False
-2026-03-28,Benin,Burkina Faso,African Cup qualifier,Benin,False
 2026-03-28,North Macedonia,Cyprus,European League B/C,North Macedonia,False
+2026-03-28,Benin,Burkina Faso,African Cup qualifier,Benin,False
+2026-03-28,Germany,Belgium,European League A,Germany,False
 2026-03-28,Burundi,Togo,African Cup qualifier,Burundi,False
 2026-03-28,Cape Verde,Mali,African Cup qualifier,Cape Verde,False
 2026-03-28,Central African Republic,Mauritania,African Cup qualifier,Central African Republic,False
 2026-03-28,Comoros,Cameroon,African Cup qualifier,Comoros,False
 2026-03-28,Congo,Namibia,African Cup qualifier,Congo,False
 2026-03-28,Equatorial Guinea,DR Congo,African Cup qualifier,Equatorial Guinea,False
+2026-03-28,Eritrea,Kenya,African Cup qualifier,Eritrea,False
 2026-03-28,Botswana,Libya,African Cup qualifier,Botswana,False
-2026-03-30,Georgia,Faroe Islands,European League B/C,Georgia,False
-2026-03-30,Croatia,Ireland,European League A/B,Croatia,False
-2026-03-30,Romania,Estonia,European League B/C,Romania,False
+2026-03-29,Scotland,Latvia,Euro Champ qual,Scotland,False
+2026-03-29,San Marino,Turkey,Euro Champ qual,San Marino,False
+2026-03-29,Montenegro,Luxembourg,Euro Champ qual,Montenegro,False
+2026-03-29,Lithuania,Northern Ireland,Euro Champ qual,Lithuania,False
+2026-03-29,Kazakhstan,Liechtenstein,Euro Champ qual,Kazakhstan,False
+2026-03-29,Italy,Finland,Euro Champ qual,Italy,False
+2026-03-29,Albania,Andorra,Euro Champ qual,Albania,False
+2026-03-29,Gibraltar,Kosovo,Euro Champ qual,Gibraltar,False
+2026-03-29,Austria,Moldova,Euro Champ qual,Austria,False
+2026-03-29,Slovakia,Azerbaijan,Euro Champ qual,Slovakia,False
+2026-03-29,Greece,Ukraine,Euro Champ qual,,True
+2026-03-29,Switzerland,Malta,Euro Champ qual,Switzerland,False
 2026-03-30,England,Norway,European League A,England,False
 2026-03-30,Portugal,Netherlands,European League A,Portugal,False
+2026-03-30,Croatia,Ireland,European League A/B,Croatia,False
+2026-03-30,Georgia,Faroe Islands,European League B/C,Georgia,False
+2026-03-30,Romania,Estonia,European League B/C,Romania,False
 2026-03-30,Wales,Slovenia,European League A/B,Wales,False
 2026-12-09,Peru,Panama,Friendly,Peru,False
 2026-12-13,United States,Jamaica,Friendly,United States,False
 2027-06-09,Antigua and Barbuda,Saint Martin,CONCACAF League C,,True
 2027-06-09,Aruba,Montserrat,CONCACAF League C,,True
+2027-06-11,Bosnia and Herzegovinaovina,Italy,Euro Champ qual,Bosnia and Herzegovina,True
+2027-06-11,Finland,Andorra,Euro Champ qual,Finland,False
+2027-06-11,Greece,Liechtenstein,Euro Champ qual,Greece,False
+2027-06-11,Kazakhstan,Hungary,Euro Champ qual,Kazakhstan,False
+2027-06-11,Malta,Denmark,Euro Champ qual,Malta,False
+2027-06-11,Scotland,Switzerland,Euro Champ qual,Scotland,False
+2027-06-12,Slovakia,San Marino,Euro Champ qual,Slovakia,False
+2027-06-12,Luxembourg,Northern Ireland,Euro Champ qual,Luxembourg,False
+2027-06-12,Kosovo,Croatia,Euro Champ qual,Kosovo,False
+2027-06-12,Gibraltar,Austria,Euro Champ qual,Gibraltar,False
+2027-06-14,Andorra,Bosnia and Herzegovinaovina,Euro Champ qual,Andorra,False
+2027-06-14,Denmark,Scotland,Euro Champ qual,Denmark,False
+2027-06-14,Hungary,Greece,Euro Champ qual,Hungary,False
+2027-06-14,Italy,Albania,Euro Champ qual,Italy,False
+2027-06-14,Kazakhstan,Ukraine,Euro Champ qual,,True
+2027-06-14,Latvia,Malta,Euro Champ qual,Latvia,False
+2027-06-15,Turkey,Azerbaijan,Euro Champ qual,Turkey,False
+2027-06-15,Montenegro,Lithuania,Euro Champ qual,Montenegro,False
+2027-06-15,Croatia,Gibraltar,Euro Champ qual,Croatia,False
+2027-06-15,Moldova,Kosovo,Euro Champ qual,Moldova,False
+2027-09-23,Albania,Bosnia and Herzegovinaovina,Euro Champ qual,Albania,False
+2027-09-23,Armenia,Ireland,Euro Champ qual,Armenia,False
+2027-09-23,Finland,Italy,Euro Champ qual,Finland,False
+2027-09-23,Hungary,Ukraine,Euro Champ qual,,True
+2027-09-23,Latvia,Scotland,Euro Champ qual,Latvia,False
+2027-09-23,Liechtenstein,Greece,Euro Champ qual,Liechtenstein,False
+2027-09-23,Switzerland,Denmark,Euro Champ qual,Switzerland,False
+2027-09-24,Montenegro,Northern Ireland,Euro Champ qual,Montenegro,False
+2027-09-24,Moldova,Croatia,Euro Champ qual,Moldova,False
+2027-09-24,Bulgaria,Slovenia,Euro Champ qual,Bulgaria,False
+2027-09-24,Austria,Gibraltar,Euro Champ qual,Austria,False
+2027-09-24,Faroe Islands,Poland,Euro Champ qual,Faroe Islands,False
+2027-09-25,Belarus,Romania,Euro Champ qual,,True
+2027-09-25,Cyprus,Wales,Euro Champ qual,Cyprus,False
+2027-09-25,San Marino,Slovakia,Euro Champ qual,San Marino,False
+2027-09-25,Serbia,Israel,Euro Champ qual,Serbia,False
+2027-09-26,Kazakhstan,Ukraine,Euro Champ qual,Kazakhstan,False
+2027-09-26,Malta,Switzerland,Euro Champ qual,Malta,False
+2027-09-26,Ireland,North Macedonia,Euro Champ qual,Ireland,False
+2027-09-26,Andorra,Albania,Euro Champ qual,Andorra,False
+2027-09-26,Denmark,Latvia,Euro Champ qual,Denmark,False
+2027-09-26,Bosnia and Herzegovinaovina,Finland,Euro Champ qual,Bosnia and Herzegovina,True
+2027-09-26,Hungary,Liechtenstein,Euro Champ qual,Hungary,False
+2027-09-27,Croatia,Austria,Euro Champ qual,Croatia,False
+2027-09-27,Iceland,Slovenia,Euro Champ qual,Iceland,False
+2027-09-27,Kosovo,Moldova,Euro Champ qual,Kosovo,False
+2027-09-27,Luxembourg,Montenegro,Euro Champ qual,Luxembourg,False
+2027-09-27,Poland,Czechia,Euro Champ qual,Poland,False
+2027-09-28,Azerbaijan,Turkey,Euro Champ qual,Azerbaijan,False
+2027-09-28,Estonia,Israel,Euro Champ qual,,True
+2027-09-28,Georgia,Wales,Euro Champ qual,Georgia,False
+2027-09-28,Sweden,Belarus,Euro Champ qual,Sweden,False
+2027-09-30,North Macedonia,Armenia,Euro Champ qual,North Macedonia,False
+2027-09-30,Scotland,Denmark,Euro Champ qual,Scotland,False
+2027-09-30,Liechtenstein,Kazakhstan,Euro Champ qual,Liechtenstein,False
+2027-09-30,Finland,Albania,Euro Champ qual,Finland,False
+2027-09-30,Italy,Bosnia and Herzegovinaovina,Euro Champ qual,Italy,False
+2027-09-30,Greece,Hungary,Euro Champ qual,Greece,False
+2027-09-30,Latvia,Switzerland,Euro Champ qual,Latvia,False
+2027-10-01,Bulgaria,Iceland,Euro Champ qual,Bulgaria,False
+2027-10-01,Croatia,Kosovo,Euro Champ qual,Croatia,False
+2027-10-01,Czechia,Faroe Islands,Euro Champ qual,Czechia,False
+2027-10-01,Gibraltar,Moldova,Euro Champ qual,Gibraltar,False
+2027-10-01,Lithuania,Luxembourg,Euro Champ qual,Lithuania,False
+2027-10-02,Cyprus,Georgia,Euro Champ qual,Cyprus,False
+2027-10-02,Estonia,Serbia,Euro Champ qual,Estonia,False
+2027-10-02,Romania,Sweden,Euro Champ qual,Romania,False
+2027-10-02,San Marino,Azerbaijan,Euro Champ qual,San Marino,False
+2027-10-03,Switzerland,Scotland,Euro Champ qual,Switzerland,False
+2027-10-03,North Macedonia,Ireland,Euro Champ qual,North Macedonia,False
+2027-10-03,Kazakhstan,Greece,Euro Champ qual,Kazakhstan,False
+2027-10-03,Denmark,Malta,Euro Champ qual,Denmark,False
+2027-10-03,Bosnia and Herzegovinaovina,Andorra,Euro Champ qual,Bosnia and Herzegovina,True
+2027-10-03,Albania,Italy,Euro Champ qual,Albania,False
+2027-10-03,Hungary,Ukraine,Euro Champ qual,Hungary,False
+2027-10-04,Austria,Croatia,Euro Champ qual,Austria,False
+2027-10-04,Kosovo,Gibraltar,Euro Champ qual,Kosovo,False
+2027-10-04,Northern Ireland,Lithuania,Euro Champ qual,Northern Ireland,False
+2027-10-04,Poland,Faroe Islands,Euro Champ qual,Poland,False
+2027-10-04,Slovenia,Bulgaria,Euro Champ qual,Slovenia,False
+2027-10-05,Azerbaijan,Slovakia,Euro Champ qual,Azerbaijan,False
+2027-10-05,Belarus,Sweden,Euro Champ qual,,True
+2027-10-05,Israel,Serbia,Euro Champ qual,,True
+2027-10-05,Wales,Cyprus,Euro Champ qual,Wales,False
+2027-11-11,Sweden,Romania,Euro Champ qual,Sweden,False
+2027-11-11,Turkey,San Marino,Euro Champ qual,Turkey,False
+2027-11-11,Moldova,Austria,Euro Champ qual,Moldova,False
+2027-11-11,Gibraltar,Croatia,Euro Champ qual,Gibraltar,False
+2027-11-11,Serbia,Estonia,Euro Champ qual,Serbia,False
+2027-11-12,Armenia,North Macedonia,Euro Champ qual,Armenia,False
+2027-11-12,Georgia,Cyprus,Euro Champ qual,Georgia,False
+2027-11-12,Hungary,Kazakhstan,Euro Champ qual,Hungary,False
+2027-11-12,Latvia,Denmark,Euro Champ qual,Latvia,False
+2027-11-12,Liechtenstein,Ukraine,Euro Champ qual,,True
+2027-11-12,Scotland,Malta,Euro Champ qual,Scotland,False
+2027-11-13,Faroe Islands,Czechia,Euro Champ qual,Faroe Islands,False
+2027-11-13,Finland,Bosnia and Herzegovinaovina,Euro Champ qual,Finland,False
+2027-11-13,Iceland,Bulgaria,Euro Champ qual,Iceland,False
+2027-11-13,Italy,Andorra,Euro Champ qual,Italy,False
+2027-11-13,Lithuania,Montenegro,Euro Champ qual,Lithuania,False
+2027-11-14,Slovakia,Turkey,Euro Champ qual,Slovakia,False
+2027-11-14,Romania,Belarus,Euro Champ qual,Romania,False
+2027-11-14,Austria,Kosovo,Euro Champ qual,Austria,False
+2027-11-14,Croatia,Moldova,Euro Champ qual,Croatia,False
+2027-11-14,Estonia,Israel,Euro Champ qual,Estonia,False
+2027-11-15,Denmark,Switzerland,Euro Champ qual,Denmark,False
+2027-11-15,Greece,Ukraine,Euro Champ qual,Greece,False
+2027-11-15,Ireland,Armenia,Euro Champ qual,Ireland,False
+2027-11-15,Liechtenstein,Hungary,Euro Champ qual,Liechtenstein,False
+2027-11-15,Malta,Latvia,Euro Champ qual,Malta,False
+2027-11-15,Wales,Georgia,Euro Champ qual,Wales,False
+2027-11-16,Andorra,Finland,Euro Champ qual,Andorra,False
+2027-11-16,Bosnia and Herzegovinaovina,Albania,Euro Champ qual,Bosnia and Herzegovina,True
+2027-11-16,Czechia,Poland,Euro Champ qual,Czechia,False
+2027-11-16,Northern Ireland,Luxembourg,Euro Champ qual,Northern Ireland,False
+2027-11-16,Slovenia,Iceland,Euro Champ qual,Slovenia,False
 2027-12-23,Saudi Arabia,Palestine,Asian Cup,Saudi Arabia,False
+2027-12-24,Uzbekistan,Jordan,Asian Cup,Saudi Arabia,True
 2027-12-24,Oman,Kuwait,Asian Cup,Saudi Arabia,True
 2027-12-24,Bahrain,North Korea,Asian Cup,Saudi Arabia,True
-2027-12-24,Uzbekistan,Jordan,Asian Cup,Saudi Arabia,True
-2027-12-25,Australia,Singapore,Asian Cup,Saudi Arabia,True
-2027-12-25,Syria,Kyrgyzstan,Asian Cup,Saudi Arabia,True
 2027-12-25,Iran,China,Asian Cup,Saudi Arabia,True
+2027-12-25,Syria,Kyrgyzstan,Asian Cup,Saudi Arabia,True
+2027-12-25,Australia,Singapore,Asian Cup,Saudi Arabia,True
 2027-12-26,Iraq,Tajikistan,Asian Cup,Saudi Arabia,True
 2027-12-26,South Korea,Yemen,Asian Cup,Saudi Arabia,True
 2027-12-26,United Arab Emirates,Vietnam,Asian Cup,Saudi Arabia,True
@@ -108,24 +248,24 @@ date,home_team,away_team,tournament,country,neutral
 2027-12-27,Qatar,Thailand,Asian Cup,Saudi Arabia,True
 2027-12-28,Palestine,Kuwait,Asian Cup,Saudi Arabia,True
 2027-12-28,Saudi Arabia,Oman,Asian Cup,Saudi Arabia,False
-2027-12-29,Uzbekistan,North Korea,Asian Cup,Saudi Arabia,True
 2027-12-29,Iran,Kyrgyzstan,Asian Cup,Saudi Arabia,True
 2027-12-29,Jordan,Bahrain,Asian Cup,Saudi Arabia,True
+2027-12-29,Uzbekistan,North Korea,Asian Cup,Saudi Arabia,True
+2027-12-30,Tajikistan,Singapore,Asian Cup,Saudi Arabia,True
 2027-12-30,China,Syria,Asian Cup,Saudi Arabia,True
 2027-12-30,Australia,Iraq,Asian Cup,Saudi Arabia,True
-2027-12-30,Tajikistan,Singapore,Asian Cup,Saudi Arabia,True
 2027-12-31,South Korea,Vietnam,Asian Cup,Saudi Arabia,True
 2027-12-31,United Arab Emirates,Yemen,Asian Cup,Saudi Arabia,True
 2028-01-01,Japan,Thailand,Asian Cup,Saudi Arabia,True
 2028-01-01,Qatar,Indonesia,Asian Cup,Saudi Arabia,True
-2028-01-02,Saudi Arabia,Kuwait,Asian Cup,Saudi Arabia,False
 2028-01-02,Oman,Palestine,Asian Cup,Saudi Arabia,True
+2028-01-02,Saudi Arabia,Kuwait,Asian Cup,Saudi Arabia,False
+2028-01-03,China,Kyrgyzstan,Asian Cup,Saudi Arabia,True
 2028-01-03,Jordan,North Korea,Asian Cup,Saudi Arabia,True
 2028-01-03,Uzbekistan,Bahrain,Asian Cup,Saudi Arabia,True
-2028-01-03,China,Kyrgyzstan,Asian Cup,Saudi Arabia,True
 2028-01-03,Iran,Syria,Asian Cup,Saudi Arabia,True
-2028-01-04,Australia,Tajikistan,Asian Cup,Saudi Arabia,True
 2028-01-04,Iraq,Singapore,Asian Cup,Saudi Arabia,True
+2028-01-04,Australia,Tajikistan,Asian Cup,Saudi Arabia,True
 2028-01-05,Vietnam,Yemen,Asian Cup,Saudi Arabia,True
 2028-01-05,Japan,Qatar,Asian Cup,Saudi Arabia,True
 2028-01-05,South Korea,United Arab Emirates,Asian Cup,Saudi Arabia,True
