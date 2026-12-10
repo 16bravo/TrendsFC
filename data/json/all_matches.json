@@ -195,7 +195,7 @@
       "rating1": 5076,
       "rating2": 4715,
       "rating_ev": 0,
-      "rank1": 63,
+      "rank1": 62,
       "rank2": 136,
       "win_prob": 82.7,
       "type": "fixture"
@@ -435,7 +435,7 @@
       "rating1": 5076,
       "rating2": 4773,
       "rating_ev": 0,
-      "rank1": 63,
+      "rank1": 62,
       "rank2": 122,
       "win_prob": 78.9,
       "type": "fixture"
@@ -695,7 +695,7 @@
       "rating1": 5076,
       "rating2": 5112,
       "rating_ev": 0,
-      "rank1": 63,
+      "rank1": 62,
       "rank2": 58,
       "win_prob": 46.0,
       "type": "fixture"
@@ -775,7 +775,7 @@
       "rating1": 5198,
       "rating2": 4847,
       "rating_ev": 0,
-      "rank1": 41,
+      "rank1": 42,
       "rank2": 104,
       "win_prob": 87.7,
       "type": "fixture"
@@ -836,7 +836,7 @@
       "rating2": 5193,
       "rating_ev": 0,
       "rank1": 26,
-      "rank2": 43,
+      "rank2": 44,
       "win_prob": 69.6,
       "type": "fixture"
     },
@@ -1116,7 +1116,7 @@
       "rating2": 5193,
       "rating_ev": 0,
       "rank1": 170,
-      "rank2": 43,
+      "rank2": 44,
       "win_prob": 3.3,
       "type": "fixture"
     },
@@ -1215,7 +1215,7 @@
       "rating1": 5184,
       "rating2": 4700,
       "rating_ev": 0,
-      "rank1": 44,
+      "rank1": 45,
       "rank2": 139,
       "win_prob": 92.5,
       "type": "fixture"
@@ -1455,7 +1455,7 @@
       "rating1": 5198,
       "rating2": 4789,
       "rating_ev": 0,
-      "rank1": 41,
+      "rank1": 42,
       "rank2": 119,
       "win_prob": 90.1,
       "type": "fixture"
@@ -1556,7 +1556,7 @@
       "rating2": 5193,
       "rating_ev": 0,
       "rank1": 35,
-      "rank2": 43,
+      "rank2": 44,
       "win_prob": 63.3,
       "type": "fixture"
     },
@@ -1616,7 +1616,7 @@
       "rating2": 5184,
       "rating_ev": 0,
       "rank1": 10,
-      "rank2": 44,
+      "rank2": 45,
       "win_prob": 86.6,
       "type": "fixture"
     },
@@ -1915,7 +1915,7 @@
       "rating1": 5184,
       "rating2": 5443,
       "rating_ev": 0,
-      "rank1": 44,
+      "rank1": 45,
       "rank2": 13,
       "win_prob": 33.3,
       "type": "fixture"
@@ -2196,7 +2196,7 @@
       "rating2": 5193,
       "rating_ev": 0,
       "rank1": 100,
-      "rank2": 43,
+      "rank2": 44,
       "win_prob": 27.0,
       "type": "fixture"
     },
@@ -2396,7 +2396,7 @@
       "rating2": 5198,
       "rating_ev": 0,
       "rank1": 76,
-      "rank2": 41,
+      "rank2": 42,
       "win_prob": 36.6,
       "type": "fixture"
     },
@@ -2416,7 +2416,7 @@
       "rating2": 5193,
       "rating_ev": 0,
       "rank1": 35,
-      "rank2": 43,
+      "rank2": 44,
       "win_prob": 52.6,
       "type": "fixture"
     },
@@ -2476,7 +2476,7 @@
       "rating2": 5184,
       "rating_ev": 0,
       "rank1": 129,
-      "rank2": 44,
+      "rank2": 45,
       "win_prob": 19.1,
       "type": "fixture"
     },
@@ -2616,7 +2616,7 @@
       "rating2": 5193,
       "rating_ev": 0,
       "rank1": 100,
-      "rank2": 43,
+      "rank2": 44,
       "win_prob": 19.2,
       "type": "fixture"
     },
@@ -2636,7 +2636,7 @@
       "rating2": 5184,
       "rating_ev": 0,
       "rank1": 13,
-      "rank2": 44,
+      "rank2": 45,
       "win_prob": 82.8,
       "type": "fixture"
     },
@@ -2756,7 +2756,7 @@
       "rating2": 5198,
       "rating_ev": 0,
       "rank1": 104,
-      "rank2": 41,
+      "rank2": 42,
       "win_prob": 25.2,
       "type": "fixture"
     },
@@ -2875,7 +2875,7 @@
       "rating1": 5184,
       "rating2": 5512,
       "rating_ev": 0,
-      "rank1": 44,
+      "rank1": 45,
       "rank2": 10,
       "win_prob": 27.1,
       "type": "fixture"
@@ -2950,15 +2950,15 @@
       "original_team2": "Panama",
       "flag1": "peru.png",
       "flag2": "panama.png",
-      "score1": "",
-      "score2": "",
-      "rating1": 5178,
-      "rating2": 5088,
-      "rating_ev": 0,
-      "rank1": 45,
-      "rank2": 61,
+      "score1": 4,
+      "score2": 0,
+      "rating1": 5199,
+      "rating2": 5067,
+      "rating_ev": 21,
+      "rank1": 41,
+      "rank2": 63,
       "win_prob": 69.7,
-      "type": "fixture"
+      "type": "past"
     },
     {
       "date": "2026-11-17",
@@ -20876,7 +20876,7 @@
       "rating2": 5193,
       "rating_ev": 0,
       "rank1": 26,
-      "rank2": 43,
+      "rank2": 44,
       "win_prob": 59.7,
       "type": "fixture"
     },
@@ -21136,7 +21136,7 @@
       "rating2": 5198,
       "rating_ev": 0,
       "rank1": 119,
-      "rank2": 41,
+      "rank2": 42,
       "win_prob": 20.9,
       "type": "fixture"
     },
@@ -21255,7 +21255,7 @@
       "rating1": 5184,
       "rating2": 4748,
       "rating_ev": 0,
-      "rank1": 44,
+      "rank1": 45,
       "rank2": 129,
       "win_prob": 91.0,
       "type": "fixture"
@@ -21856,7 +21856,7 @@
       "rating2": 5194,
       "rating_ev": 0,
       "rank1": 68,
-      "rank2": 42,
+      "rank2": 43,
       "win_prob": 42.5,
       "type": "fixture"
     },
@@ -23616,7 +23616,7 @@
       "rating2": 5193,
       "rating_ev": 0,
       "rank1": 170,
-      "rank2": 43,
+      "rank2": 44,
       "win_prob": 5.1,
       "type": "fixture"
     },
@@ -23656,7 +23656,7 @@
       "rating2": 5184,
       "rating_ev": 0,
       "rank1": 139,
-      "rank2": 44,
+      "rank2": 45,
       "win_prob": 16.3,
       "type": "fixture"
     },
@@ -23795,7 +23795,7 @@
       "rating1": 5198,
       "rating2": 4972,
       "rating_ev": 0,
-      "rank1": 41,
+      "rank1": 42,
       "rank2": 76,
       "win_prob": 80.7,
       "type": "fixture"
@@ -24395,7 +24395,7 @@
       "rating1": 5194,
       "rating2": 4570,
       "rating_ev": 0,
-      "rank1": 42,
+      "rank1": 43,
       "rank2": 159,
       "win_prob": 95.6,
       "type": "fixture"
@@ -24933,11 +24933,11 @@
       "score1": "",
       "score2": "",
       "rating1": 5263,
-      "rating2": 5088,
+      "rating2": 5067,
       "rating_ev": 0,
       "rank1": 29,
-      "rank2": 61,
-      "win_prob": 68.3,
+      "rank2": 63,
+      "win_prob": 70.3,
       "type": "fixture"
     },
     {

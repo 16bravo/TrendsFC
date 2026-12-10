@@ -1,18 +1,18 @@
 {
   "team": "Peru",
   "stats": {
-    "matches_played": 718,
-    "wins": 232,
+    "matches_played": 719,
+    "wins": 233,
     "draws": 177,
     "losses": 309,
-    "goals_for": 870,
+    "goals_for": 874,
     "goals_against": 1005,
-    "goal_difference": -135,
-    "win_percentage": 32.3,
+    "goal_difference": -131,
+    "win_percentage": 32.4,
     "avg_points": 1.22,
     "best_rank": 13,
     "worst_rank": 76,
-    "avg_rank": 32.19,
+    "avg_rank": 32.2,
     "biggest_win": {
       "score": "9-1",
       "opponent": "Ecuador",
@@ -25,11 +25,11 @@
       "date": "1997-06-26",
       "flag": "brazil.png"
     },
-    "home_matches": 270,
+    "home_matches": 271,
     "away_matches": 255,
     "neutral_matches": 193,
     "first_match_date": "1927-11-01",
-    "last_match_date": "2026-11-13"
+    "last_match_date": "2026-12-09"
   },
   "matches": [
     {
@@ -42,17 +42,17 @@
       "original_team2": "Panama",
       "flag1": "peru.png",
       "flag2": "panama.png",
-      "score1": "",
-      "score2": "",
-      "rating1": 5178,
-      "rating2": 5088,
-      "rating_ev": 0,
-      "rank": 45,
+      "score1": 4,
+      "score2": 0,
+      "rating1": 5199,
+      "rating2": 5067,
+      "rating_ev": 21,
+      "rank": 41,
       "win_prob": 69.7,
-      "type": "fixture",
-      "points_off": 5004,
+      "type": "past",
+      "points_off": 5034.354629316713,
       "points_def": 4905,
-      "ranking_off": 55,
+      "ranking_off": 36,
       "ranking_def": 36
     },
     {

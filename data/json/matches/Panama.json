@@ -1,18 +1,18 @@
 {
   "team": "Panama",
   "stats": {
-    "matches_played": 607,
+    "matches_played": 608,
     "wins": 201,
     "draws": 150,
-    "losses": 256,
+    "losses": 257,
     "goals_for": 756,
-    "goals_against": 926,
-    "goal_difference": -170,
+    "goals_against": 930,
+    "goal_difference": -174,
     "win_percentage": 33.1,
     "avg_points": 1.24,
     "best_rank": 39,
     "worst_rank": 142,
-    "avg_rank": 84.66,
+    "avg_rank": 84.62,
     "biggest_win": {
       "score": "13-0",
       "opponent": "Anguilla",
@@ -26,10 +26,10 @@
       "flag": "costa_rica.png"
     },
     "home_matches": 204,
-    "away_matches": 233,
+    "away_matches": 234,
     "neutral_matches": 170,
     "first_match_date": "1938-02-12",
-    "last_match_date": "2026-11-15"
+    "last_match_date": "2026-12-09"
   },
   "matches": [
     {
@@ -42,18 +42,18 @@
       "original_team2": "Peru",
       "flag1": "panama.png",
       "flag2": "peru.png",
-      "score1": "",
-      "score2": "",
-      "rating1": 5088,
-      "rating2": 5178,
-      "rating_ev": 0,
-      "rank": 61,
+      "score1": 0,
+      "score2": 4,
+      "rating1": 5067,
+      "rating2": 5199,
+      "rating_ev": -21,
+      "rank": 63,
       "win_prob": 30.3,
-      "type": "fixture",
+      "type": "past",
       "points_off": 4959,
-      "points_def": 4871,
+      "points_def": 4840.645370683287,
       "ranking_off": 73,
-      "ranking_def": 50
+      "ranking_def": 60
     },
     {
       "date": "2026-11-15",
@@ -366,16 +366,16 @@
       "flag2": "canada.png",
       "score1": "",
       "score2": "",
-      "rating1": 5088,
+      "rating1": 5067,
       "rating2": 5263,
       "rating_ev": 0,
-      "rank": 61,
-      "win_prob": 31.7,
+      "rank": 63,
+      "win_prob": 29.7,
       "type": "fixture",
       "points_off": 4959,
-      "points_def": 4871,
+      "points_def": 4840.645370683287,
       "ranking_off": 73,
-      "ranking_def": 50
+      "ranking_def": 60
     },
     {
       "date": "2026-01-22",
