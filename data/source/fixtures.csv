@@ -1,12 +1,11 @@
 date,home_team,away_team,tournament,country,neutral
 2026-01-31,Guatemala,Mexico,Friendly,United States,True
-2026-03-25,Nicaragua,Haiti,CONCACAF Ch q,Nicaragua,False
-2026-03-25,Namibia,Comoros,African Cup qualifier,Namibia,False
+2026-03-25,Puerto Rico,Costa Rica,CONCACAF Ch q,Puerto Rico,False
 2026-03-25,Niger,Gabon,African Cup qualifier,Niger,False
 2026-03-25,Nigeria,Guinea-Bissau,African Cup qualifier,Nigeria,False
 2026-03-25,Rwanda,Cape Verde,African Cup qualifier,Rwanda,False
 2026-03-25,Senegal,Ethiopia,African Cup qualifier,Senegal,False
-2026-03-25,South Africa,Eritrea,African Cup qualifier,South Africa,False
+2026-03-25,Sierra Leone,Equatorial Guinea,African Cup qualifier,Sierra Leone,False
 2026-03-25,Sudan,Mozambique,African Cup qualifier,Sudan,False
 2026-03-25,Tanzania,Madagascar,African Cup qualifier,Tanzania,False
 2026-03-25,Togo,Zambia,African Cup qualifier,Togo,False
@@ -16,46 +15,47 @@ date,home_team,away_team,tournament,country,neutral
 2026-03-25,Dominican Republic,Guatemala,CONCACAF Ch q,Dominican Rep,True
 2026-03-25,El Salvador,Curaçao,CONCACAF Ch q,El Salvador,False
 2026-03-25,French Guiana,Honduras,CONCACAF Ch q,French Guiana,False
-2026-03-25,Puerto Rico,Costa Rica,CONCACAF Ch q,Puerto Rico,False
+2026-03-25,Nicaragua,Haiti,CONCACAF Ch q,Nicaragua,False
 2026-03-25,Trinidad and Tobago,Suriname,CONCACAF Ch q,Trinidad and Tobago,False
+2026-03-25,Namibia,Comoros,African Cup qualifier,Namibia,False
 2026-03-25,Morocco,Lesotho,African Cup qualifier,Morocco,False
-2026-03-25,Mauritania,Benin,African Cup qualifier,Mauritania,False
-2026-03-25,Sierra Leone,Equatorial Guinea,African Cup qualifier,Sierra Leone,False
-2026-03-25,Malawi,Angola,African Cup qualifier,Malawi,False
-2026-03-25,Belgium,Germany,European League,Belgium,False
+2026-03-25,South Africa,Eritrea,African Cup qualifier,South Africa,False
 2026-03-25,Mali,Liberia,African Cup qualifier,Mali,False
-2026-03-25,Spain,France,European League,Spain,False
+2026-03-25,Belgium,Germany,European League,Belgium,False
+2026-03-25,Mauritania,Benin,African Cup qualifier,Mauritania,False
+2026-03-25,Bosnia and Herzegovinaovina,Denmark,European League A/B,Bosnia and Herzegovina,True
 2026-03-25,Hungary,Serbia,European League A/B,Hungary,False
 2026-03-25,Belarus,Israel,European League B/C,,True
 2026-03-25,Cyprus,North Macedonia,European League B/C,Cyprus,False
 2026-03-25,Algeria,Burundi,African Cup qualifier,Algeria,False
 2026-03-25,Botswana,Tunisia,African Cup qualifier,Botswana,False
-2026-03-25,Bosnia and Herzegovinaovina,Denmark,European League A/B,Bosnia and Herzegovina,True
-2026-03-25,Cameroon,Congo,African Cup qualifier,Cameroon,False
+2026-03-25,Burkina Faso,Central African Republic,African Cup qualifier,Burkina Faso,False
+2026-03-25,Spain,France,European League,Spain,False
 2026-03-25,DR Congo,Zimbabwe,African Cup qualifier,DR Congo,False
 2026-03-25,Egypt,South Sudan,African Cup qualifier,Egypt,False
 2026-03-25,Gambia,Ghana,African Cup qualifier,Gambia,False
 2026-03-25,Ivory Coast,Somalia,African Cup qualifier,Ivory Coast,False
 2026-03-25,Kenya,Guinea,African Cup qualifier,Kenya,False
 2026-03-25,Libya,Uganda,African Cup qualifier,Libya,False
-2026-03-25,Burkina Faso,Central African Republic,African Cup qualifier,Burkina Faso,False
+2026-03-25,Malawi,Angola,African Cup qualifier,Malawi,False
+2026-03-25,Cameroon,Congo,African Cup qualifier,Cameroon,False
+2026-03-26,Saint Lucia,St Vincent & Grenadines,CONCACAF League B,,True
+2026-03-26,Cuba,Guyana,CONCACAF League B,,True
+2026-03-26,Turkey,Slovakia,Euro Champ qual,Turkey,False
+2026-03-26,Switzerland,Latvia,Euro Champ qual,Switzerland,False
 2026-03-26,Northern Ireland,Montenegro,Euro Champ qual,Northern Ireland,False
 2026-03-26,Moldova,Gibraltar,Euro Champ qual,Moldova,False
 2026-03-26,Malta,Scotland,Euro Champ qual,Malta,False
-2026-03-26,Luxembourg,Lithuania,Euro Champ qual,Luxembourg,False
+2026-03-26,Greece,Kazakhstan,Euro Champ qual,Greece,False
 2026-03-26,Liechtenstein,Ukraine,Euro Champ qual,Liechtenstein,False
 2026-03-26,Kosovo,Austria,Euro Champ qual,Kosovo,False
-2026-03-26,Albania,Finland,Euro Champ qual,Albania,False
 2026-03-26,Azerbaijan,San Marino,Euro Champ qual,Azerbaijan,False
 2026-03-26,Andorra,Italy,Euro Champ qual,Andorra,False
-2026-03-26,Cuba,Guyana,CONCACAF League B,,True
-2026-03-26,Switzerland,Latvia,Euro Champ qual,Switzerland,False
-2026-03-26,Saint Lucia,St Vincent & Grenadines,CONCACAF League B,,True
-2026-03-26,Greece,Kazakhstan,Euro Champ qual,Greece,False
-2026-03-26,Turkey,Slovakia,Euro Champ qual,Turkey,False
+2026-03-26,Albania,Finland,Euro Champ qual,Albania,False
+2026-03-26,Luxembourg,Lithuania,Euro Champ qual,Luxembourg,False
+2026-03-27,Faroe Islands,Georgia,European League B/C,Faroe Islands,False
 2026-03-27,Estonia,Romania,European League B/C,Estonia,False
 2026-03-27,Slovenia,Wales,European League A/B,Slovenia,False
-2026-03-27,Faroe Islands,Georgia,European League B/C,Faroe Islands,False
 2026-03-27,Ireland,Croatia,European League A/B,Ireland,False
 2026-03-27,Norway,England,European League,Norway,False
 2026-03-27,Netherlands,Portugal,European League,Netherlands,False
@@ -74,9 +74,9 @@ date,home_team,away_team,tournament,country,neutral
 2026-03-28,Guatemala,Dominican Republic,CONCACAF Ch q,Guatemala,False
 2026-03-28,Haiti,Nicaragua,CONCACAF Ch q,Haiti,False
 2026-03-28,Honduras,French Guiana,CONCACAF Ch q,Honduras,False
-2026-03-28,Suriname,Trinidad and Tobago,CONCACAF Ch q,Suriname,False
-2026-03-28,Guinea-Bissau,Tanzania,African Cup qualifier,Guinea-Bissau,False
 2026-03-28,Jamaica,Aruba,CONCACAF Ch q,Jamaica,False
+2026-03-28,Guinea-Bissau,Tanzania,African Cup qualifier,Guinea-Bissau,False
+2026-03-28,Suriname,Trinidad and Tobago,CONCACAF Ch q,Suriname,False
 2026-03-28,Ghana,Ivory Coast,African Cup qualifier,Ghana,False
 2026-03-28,Angola,Egypt,African Cup qualifier,Angola,False
 2026-03-28,Ethiopia,Sudan,African Cup qualifier,Ethiopia,False
@@ -96,25 +96,24 @@ date,home_team,away_team,tournament,country,neutral
 2026-03-28,Equatorial Guinea,DR Congo,African Cup qualifier,Equatorial Guinea,False
 2026-03-28,Eritrea,Kenya,African Cup qualifier,Eritrea,False
 2026-03-28,Botswana,Libya,African Cup qualifier,Botswana,False
+2026-03-29,Slovakia,Azerbaijan,Euro Champ qual,Slovakia,False
 2026-03-29,Scotland,Latvia,Euro Champ qual,Scotland,False
 2026-03-29,San Marino,Turkey,Euro Champ qual,San Marino,False
 2026-03-29,Montenegro,Luxembourg,Euro Champ qual,Montenegro,False
 2026-03-29,Lithuania,Northern Ireland,Euro Champ qual,Lithuania,False
 2026-03-29,Kazakhstan,Liechtenstein,Euro Champ qual,Kazakhstan,False
-2026-03-29,Italy,Finland,Euro Champ qual,Italy,False
-2026-03-29,Albania,Andorra,Euro Champ qual,Albania,False
-2026-03-29,Gibraltar,Kosovo,Euro Champ qual,Gibraltar,False
 2026-03-29,Austria,Moldova,Euro Champ qual,Austria,False
-2026-03-29,Slovakia,Azerbaijan,Euro Champ qual,Slovakia,False
 2026-03-29,Greece,Ukraine,Euro Champ qual,,True
+2026-03-29,Gibraltar,Kosovo,Euro Champ qual,Gibraltar,False
+2026-03-29,Albania,Andorra,Euro Champ qual,Albania,False
 2026-03-29,Switzerland,Malta,Euro Champ qual,Switzerland,False
-2026-03-30,England,Norway,European League A,England,False
-2026-03-30,Portugal,Netherlands,European League A,Portugal,False
+2026-03-29,Italy,Finland,Euro Champ qual,Italy,False
 2026-03-30,Croatia,Ireland,European League A/B,Croatia,False
-2026-03-30,Georgia,Faroe Islands,European League B/C,Georgia,False
-2026-03-30,Romania,Estonia,European League B/C,Romania,False
+2026-03-30,Portugal,Netherlands,European League A,Portugal,False
 2026-03-30,Wales,Slovenia,European League A/B,Wales,False
-2026-12-12,Reunion,Mayotte,Friendly,Reunion,False
+2026-03-30,Romania,Estonia,European League B/C,Romania,False
+2026-03-30,England,Norway,European League A,England,False
+2026-03-30,Georgia,Faroe Islands,European League B/C,Georgia,False
 2026-12-13,United States,Jamaica,Friendly,United States,False
 2027-06-09,Antigua and Barbuda,Saint Martin,CONCACAF League C,,True
 2027-06-09,Aruba,Montserrat,CONCACAF League C,,True
