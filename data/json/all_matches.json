@@ -26379,46 +26379,6 @@
       "rank2": 80,
       "win_prob": 80.2,
       "type": "past"
-    },
-    {
-      "date": "2025-12-12",
-      "country": "Qatar",
-      "tournament": "Arab Cup",
-      "team1": "Algeria",
-      "team2": "United Arab Emirates",
-      "original_team1": "Algeria",
-      "original_team2": "United Arab Emirates",
-      "flag1": "algeria.png",
-      "flag2": "uae.png",
-      "score1": 1,
-      "score2": 1,
-      "rating1": 5206,
-      "rating2": 4974,
-      "rating_ev": -16,
-      "rank1": 38,
-      "rank2": 77,
-      "win_prob": 76.0,
-      "type": "past"
-    },
-    {
-      "date": "2025-12-12",
-      "country": "Qatar",
-      "tournament": "Arab Cup",
-      "team1": "Jordan",
-      "team2": "Iraq",
-      "original_team1": "Jordan",
-      "original_team2": "Iraq",
-      "flag1": "jordan.png",
-      "flag2": "iraq.png",
-      "score1": 1,
-      "score2": 0,
-      "rating1": 5118,
-      "rating2": 4957,
-      "rating_ev": 5,
-      "rank1": 56,
-      "rank2": 80,
-      "win_prob": 66.0,
-      "type": "past"
     }
   ]
 }
