@@ -1,18 +1,18 @@
 {
   "team": "Jamaica",
   "stats": {
-    "matches_played": 726,
+    "matches_played": 727,
     "wins": 282,
     "draws": 170,
-    "losses": 274,
+    "losses": 275,
     "goals_for": 964,
-    "goals_against": 948,
-    "goal_difference": 16,
+    "goals_against": 952,
+    "goal_difference": 12,
     "win_percentage": 38.8,
     "avg_points": 1.4,
     "best_rank": 49,
     "worst_rank": 146,
-    "avg_rank": 86.33,
+    "avg_rank": 86.32,
     "biggest_win": {
       "score": "12-0",
       "opponent": "British Virgin Islands",
@@ -26,10 +26,10 @@
       "flag": "costa_rica.png"
     },
     "home_matches": 273,
-    "away_matches": 273,
+    "away_matches": 274,
     "neutral_matches": 180,
     "first_match_date": "1925-03-22",
-    "last_match_date": "2026-11-17"
+    "last_match_date": "2026-12-13"
   },
   "matches": [
     {
@@ -42,18 +42,18 @@
       "original_team2": "United States",
       "flag1": "jamaica.png",
       "flag2": "usa.png",
-      "score1": "",
-      "score2": "",
-      "rating1": 4956,
-      "rating2": 5351,
-      "rating_ev": 0,
-      "rank": 78,
+      "score1": 0,
+      "score2": 4,
+      "rating1": 4944,
+      "rating2": 5363,
+      "rating_ev": -12,
+      "rank": 81,
       "win_prob": 10.5,
-      "type": "fixture",
+      "type": "past",
       "points_off": 4887,
-      "points_def": 4805,
+      "points_def": 4780.852440057289,
       "ranking_off": 93,
-      "ranking_def": 75
+      "ranking_def": 87
     },
     {
       "date": "2026-11-17",
@@ -320,16 +320,16 @@
       "flag2": "aruba.png",
       "score1": "",
       "score2": "",
-      "rating1": 4956,
+      "rating1": 4944,
       "rating2": 4260,
       "rating_ev": 0,
-      "rank": 78,
-      "win_prob": 96.6,
+      "rank": 81,
+      "win_prob": 96.4,
       "type": "fixture",
       "points_off": 4887,
-      "points_def": 4805,
+      "points_def": 4780.852440057289,
       "ranking_off": 93,
-      "ranking_def": 75
+      "ranking_def": 87
     },
     {
       "date": "2026-03-26",
@@ -366,16 +366,16 @@
       "flag2": "aruba.png",
       "score1": "",
       "score2": "",
-      "rating1": 4956,
+      "rating1": 4944,
       "rating2": 4260,
       "rating_ev": 0,
-      "rank": 78,
-      "win_prob": 92.2,
+      "rank": 81,
+      "win_prob": 91.8,
       "type": "fixture",
       "points_off": 4887,
-      "points_def": 4805,
+      "points_def": 4780.852440057289,
       "ranking_off": 93,
-      "ranking_def": 75
+      "ranking_def": 87
     },
     {
       "date": "2026-02-21",

@@ -1,7 +1,7 @@
 {
   "year": "latest",
   "latest_date": [
-    "2026-12-09"
+    "2026-12-13"
   ],
   "rankings": [
     {
@@ -294,6 +294,24 @@
     },
     {
       "ranking": 17,
+      "flag": "usa.png",
+      "team": "United States",
+      "reference_team": "United States",
+      "points": 5363,
+      "points_off": 5180,
+      "points_def": 4874,
+      "confederation": "CONCACAF",
+      "ranking_off": 17,
+      "ranking_def": 45,
+      "ranking_change": 13,
+      "points_change": 97,
+      "ranking_off_change": 16,
+      "points_off_change": 101,
+      "ranking_def_change": 30,
+      "points_def_change": 63
+    },
+    {
+      "ranking": 18,
       "flag": "paraguay.png",
       "team": "Paraguay",
       "reference_team": "Paraguay",
@@ -303,7 +321,7 @@
       "confederation": "CONMEBOL",
       "ranking_off": 28,
       "ranking_def": 5,
-      "ranking_change": 11,
+      "ranking_change": 10,
       "points_change": 69,
       "ranking_off_change": 6,
       "points_off_change": 14,
@@ -311,7 +329,7 @@
       "points_def_change": 91
     },
     {
-      "ranking": 18,
+      "ranking": 19,
       "flag": "russia.png",
       "team": "Russia",
       "reference_team": "Russia",
@@ -321,30 +339,12 @@
       "confederation": "UEFA",
       "ranking_off": 13,
       "ranking_def": 37,
-      "ranking_change": 4,
+      "ranking_change": 3,
       "points_change": 27,
       "ranking_off_change": 9,
       "points_off_change": 68,
       "ranking_def_change": 1,
       "points_def_change": -15
-    },
-    {
-      "ranking": 19,
-      "flag": "usa.png",
-      "team": "United States",
-      "reference_team": "United States",
-      "points": 5351,
-      "points_off": 5156,
-      "points_def": 4874,
-      "confederation": "CONCACAF",
-      "ranking_off": 18,
-      "ranking_def": 45,
-      "ranking_change": 11,
-      "points_change": 85,
-      "ranking_off_change": 15,
-      "points_off_change": 77,
-      "ranking_def_change": 30,
-      "points_def_change": 63
     },
     {
       "ranking": 20,
@@ -427,11 +427,11 @@
       "points_off": 5180,
       "points_def": 4867,
       "confederation": "CAF",
-      "ranking_off": 17,
+      "ranking_off": 18,
       "ranking_def": 50,
       "ranking_change": 0,
       "points_change": -22,
-      "ranking_off_change": 2,
+      "ranking_off_change": 1,
       "points_off_change": 35,
       "ranking_def_change": -20,
       "points_def_change": -75
@@ -1112,12 +1112,12 @@
       "points_def": 4783,
       "confederation": "AFC",
       "ranking_off": 38,
-      "ranking_def": 86,
+      "ranking_def": 85,
       "ranking_change": -7,
       "points_change": -43,
       "ranking_off_change": 36,
       "points_off_change": 101,
-      "ranking_def_change": -39,
+      "ranking_def_change": -38,
       "points_def_change": -101
     },
     {
@@ -1292,12 +1292,12 @@
       "points_def": 4801,
       "confederation": "CAF",
       "ranking_off": 55,
-      "ranking_def": 76,
+      "ranking_def": 75,
       "ranking_change": -2,
       "points_change": -20,
       "ranking_off_change": 7,
       "points_off_change": 28,
-      "ranking_def_change": -27,
+      "ranking_def_change": -26,
       "points_def_change": -68
     },
     {
@@ -1382,12 +1382,12 @@
       "points_def": 4798,
       "confederation": "CONCACAF",
       "ranking_off": 58,
-      "ranking_def": 77,
+      "ranking_def": 76,
       "ranking_change": -5,
       "points_change": -47,
       "ranking_off_change": -6,
       "points_off_change": -8,
-      "ranking_def_change": -23,
+      "ranking_def_change": -22,
       "points_def_change": -54
     },
     {
@@ -1409,25 +1409,7 @@
       "points_def_change": -19
     },
     {
-      "ranking": 78,
-      "flag": "jamaica.png",
-      "team": "Jamaica",
-      "reference_team": "Jamaica",
-      "points": 4956,
-      "points_off": 4887,
-      "points_def": 4805,
-      "confederation": "CONCACAF",
-      "ranking_off": 93,
-      "ranking_def": 75,
-      "ranking_change": 12,
-      "points_change": 63,
-      "ranking_off_change": 26,
-      "points_off_change": 70,
-      "ranking_def_change": -1,
-      "points_def_change": -8
-    },
-    {
-      "ranking": 80,
+      "ranking": 79,
       "flag": "tunisia.png",
       "team": "Tunisia",
       "reference_team": "Tunisia",
@@ -1437,7 +1419,7 @@
       "confederation": "CAF",
       "ranking_off": 79,
       "ranking_def": 107,
-      "ranking_change": -18,
+      "ranking_change": -17,
       "points_change": -149,
       "ranking_off_change": -19,
       "points_off_change": -51,
@@ -1445,7 +1427,7 @@
       "points_def_change": -136
     },
     {
-      "ranking": 81,
+      "ranking": 80,
       "flag": "guinea.png",
       "team": "Guinea",
       "reference_team": "Guinea",
@@ -1454,13 +1436,31 @@
       "points_def": 4797,
       "confederation": "CAF",
       "ranking_off": 81,
-      "ranking_def": 78,
-      "ranking_change": 0,
+      "ranking_def": 77,
+      "ranking_change": 1,
       "points_change": -7,
       "ranking_off_change": -2,
       "points_off_change": 15,
-      "ranking_def_change": -19,
+      "ranking_def_change": -18,
       "points_def_change": -47
+    },
+    {
+      "ranking": 81,
+      "flag": "jamaica.png",
+      "team": "Jamaica",
+      "reference_team": "Jamaica",
+      "points": 4944,
+      "points_off": 4887,
+      "points_def": 4780,
+      "confederation": "CONCACAF",
+      "ranking_off": 93,
+      "ranking_def": 87,
+      "ranking_change": 9,
+      "points_change": 51,
+      "ranking_off_change": 26,
+      "points_off_change": 70,
+      "ranking_def_change": -13,
+      "points_def_change": -33
     },
     {
       "ranking": 82,
@@ -1490,12 +1490,12 @@
       "points_def": 4790,
       "confederation": "UEFA",
       "ranking_off": 119,
-      "ranking_def": 83,
+      "ranking_def": 82,
       "ranking_change": 3,
       "points_change": 9,
       "ranking_off_change": 1,
       "points_off_change": 9,
-      "ranking_def_change": -17,
+      "ranking_def_change": -16,
       "points_def_change": -38
     },
     {
@@ -1544,12 +1544,12 @@
       "points_def": 4781,
       "confederation": "CAF",
       "ranking_off": 88,
-      "ranking_def": 87,
+      "ranking_def": 86,
       "ranking_change": 2,
       "points_change": 31,
       "ranking_off_change": 4,
       "points_off_change": 19,
-      "ranking_def_change": -20,
+      "ranking_def_change": -19,
       "points_def_change": -45
     },
     {
@@ -1562,12 +1562,12 @@
       "points_def": 4797,
       "confederation": "CONCACAF",
       "ranking_off": 80,
-      "ranking_def": 78,
+      "ranking_def": 77,
       "ranking_change": -8,
       "points_change": -40,
       "ranking_off_change": 2,
       "points_off_change": 24,
-      "ranking_def_change": -16,
+      "ranking_def_change": -15,
       "points_def_change": -44
     },
     {
@@ -1670,12 +1670,12 @@
       "points_def": 4791,
       "confederation": "CAF",
       "ranking_off": 110,
-      "ranking_def": 82,
+      "ranking_def": 81,
       "ranking_change": 0,
       "points_change": 13,
       "ranking_off_change": 2,
       "points_off_change": 14,
-      "ranking_def_change": -2,
+      "ranking_def_change": -1,
       "points_def_change": -7
     },
     {
@@ -1688,12 +1688,12 @@
       "points_def": 4787,
       "confederation": "CAF",
       "ranking_off": 98,
-      "ranking_def": 85,
+      "ranking_def": 84,
       "ranking_change": 9,
       "points_change": 40,
       "ranking_off_change": 6,
       "points_off_change": 24,
-      "ranking_def_change": 19,
+      "ranking_def_change": 20,
       "points_def_change": 48
     },
     {
@@ -1814,12 +1814,12 @@
       "points_def": 4795,
       "confederation": "CAF",
       "ranking_off": 134,
-      "ranking_def": 81,
+      "ranking_def": 80,
       "ranking_change": 31,
       "points_change": 123,
       "ranking_off_change": 27,
       "points_off_change": 67,
-      "ranking_def_change": 25,
+      "ranking_def_change": 26,
       "points_def_change": 58
     },
     {
@@ -1994,12 +1994,12 @@
       "points_def": 4790,
       "confederation": "CAF",
       "ranking_off": 146,
-      "ranking_def": 83,
+      "ranking_def": 82,
       "ranking_change": -4,
       "points_change": -18,
       "ranking_off_change": -13,
       "points_off_change": -34,
-      "ranking_def_change": 0,
+      "ranking_def_change": 1,
       "points_def_change": -6
     },
     {
@@ -2408,12 +2408,12 @@
       "points_def": 4796,
       "confederation": "AFC",
       "ranking_off": 126,
-      "ranking_def": 80,
+      "ranking_def": 79,
       "ranking_change": 14,
       "points_change": 73,
       "ranking_off_change": 30,
       "points_off_change": 68,
-      "ranking_def_change": 16,
+      "ranking_def_change": 17,
       "points_def_change": 25
     },
     {
