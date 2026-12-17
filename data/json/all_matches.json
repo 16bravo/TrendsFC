@@ -26359,46 +26359,6 @@
       "rank2": 110,
       "win_prob": 71.2,
       "type": "past"
-    },
-    {
-      "date": "2025-12-16",
-      "country": "Egypt",
-      "tournament": "Friendly",
-      "team1": "Egypt",
-      "team2": "Nigeria",
-      "original_team1": "Egypt",
-      "original_team2": "Nigeria",
-      "flag1": "egypt.png",
-      "flag2": "nigeria.png",
-      "score1": 2,
-      "score2": 1,
-      "rating1": 5009,
-      "rating2": 5096,
-      "rating_ev": 7,
-      "rank1": 72,
-      "rank2": 61,
-      "win_prob": 49.9,
-      "type": "past"
-    },
-    {
-      "date": "2025-12-16",
-      "country": "Spain",
-      "tournament": "Friendly",
-      "team1": "DR Congo",
-      "team2": "Zambia",
-      "original_team1": "DR Congo",
-      "original_team2": "Zambia",
-      "flag1": "dr_congo.png",
-      "flag2": "zambia.png",
-      "score1": 2,
-      "score2": 0,
-      "rating1": 5070,
-      "rating2": 4833,
-      "rating_ev": 7,
-      "rank1": 64,
-      "rank2": 103,
-      "win_prob": 72.6,
-      "type": "past"
     }
   ]
 }
