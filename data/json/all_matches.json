@@ -25081,6 +25081,26 @@
       "type": "fixture"
     },
     {
+      "date": "2026-01-27",
+      "country": "New Zealand",
+      "tournament": "Friendly tournament",
+      "team1": "Kiribati",
+      "team2": "Tuvalu",
+      "original_team1": "Kiribati",
+      "original_team2": "Tuvalu",
+      "flag1": "kiribati.png",
+      "flag2": "tuvalu.png",
+      "score1": "",
+      "score2": "",
+      "rating1": 2060,
+      "rating2": 2914,
+      "rating_ev": 0,
+      "rank1": 222,
+      "rank2": 218,
+      "win_prob": 3.0,
+      "type": "fixture"
+    },
+    {
       "date": "2026-01-26",
       "country": "United Arab Emirates",
       "tournament": "Friendly",
@@ -26338,26 +26358,6 @@
       "rank1": 58,
       "rank2": 110,
       "win_prob": 85.7,
-      "type": "past"
-    },
-    {
-      "date": "2025-12-17",
-      "country": "Portugal",
-      "tournament": "Friendly",
-      "team1": "Angola",
-      "team2": "Mozambique",
-      "original_team1": "Angola",
-      "original_team2": "Mozambique",
-      "flag1": "angola.png",
-      "flag2": "mozambique.png",
-      "score1": 4,
-      "score2": 1,
-      "rating1": 5041,
-      "rating2": 4807,
-      "rating_ev": 14,
-      "rank1": 68,
-      "rank2": 110,
-      "win_prob": 71.2,
       "type": "past"
     }
   ]
