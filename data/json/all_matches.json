@@ -26259,46 +26259,6 @@
       "rank2": 70,
       "win_prob": 45.6,
       "type": "past"
-    },
-    {
-      "date": "2025-12-21",
-      "country": "Morocco",
-      "tournament": "African Nations Cup",
-      "team1": "Morocco",
-      "team2": "Comoros",
-      "original_team1": "Morocco",
-      "original_team2": "Comoros",
-      "flag1": "morocco.png",
-      "flag2": "comoros.png",
-      "score1": 2,
-      "score2": 0,
-      "rating1": 5313,
-      "rating2": 4829,
-      "rating_ev": -7,
-      "rank1": 23,
-      "rank2": 104,
-      "win_prob": 92.9,
-      "type": "past"
-    },
-    {
-      "date": "2025-12-21",
-      "country": "Peru",
-      "tournament": "Friendly",
-      "team1": "Peru",
-      "team2": "Bolivia",
-      "original_team1": "Peru",
-      "original_team2": "Bolivia",
-      "flag1": "peru.png",
-      "flag2": "bolivia.png",
-      "score1": 2,
-      "score2": 0,
-      "rating1": 5213,
-      "rating2": 5074,
-      "rating_ev": 7,
-      "rank1": 38,
-      "rank2": 63,
-      "win_prob": 72.9,
-      "type": "past"
     }
   ]
 }
